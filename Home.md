@@ -1,0 +1,1 @@
+This is the wiki for SQLr. We'll add discussions, architecture designs, and vision planning here.
